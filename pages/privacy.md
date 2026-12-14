@@ -1,31 +1,37 @@
 ---
 layout: page
 title: Privacy Policy
+privacy_page: true
 ---
 
+Last updated: December 14, 2026.
 
-# Privacy Policy
+This policy covers Alexander Rau's **rpi.loonix.ca** blog and **lim.loonix.ca** hardware project site. For questions about these sites or your privacy choices, contact [alexander@rau.ca](mailto:alexander@rau.ca).
 
-We are committed to protecting the privacy of our users and the overall integrity of the Internet. To that end, we are disclosing here any issues related to privacy in the collection by this website of personally identifiable information.
+## Hosting and site content
 
-We have adopted a set of information management guidelines that serve as the basis for our user and advertising relationships. Accordingly, guidelines are subject to change and any such changes to our privacy policy will be posted on this page without notification.
+These public sites are hosted on GitHub Pages. Visiting them sends technical information, such as your IP address and requested resource, to GitHub and its delivery providers. See [GitHub's privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement). Site fonts and some embedded resources are supplied by third parties; requesting them can disclose your IP address and browser information to those providers. External links and embedded media follow the destination provider's own policies.
 
-A summary of the potential privacy matters of this website as it realtes to users' privacy is as follows:
+These sites do not offer visitor accounts or a mailing-list signup. If you choose to email the site owner, the information in your message is used to respond to your request. Public GitHub discussions and contributions are governed by GitHub's policies.
 
+## Advertising and your choices
 
-## WHAT INFORMATION WE DO AND DO NOT COLLECT ABOUT YOU?
+We use **Google AdSense** to support these sites. Google and its advertising partners may process device/browser information, IP addresses, page information and identifiers to deliver ads, measure them and prevent fraud. Advertising cookies can be used to personalize ads based on visits to these and other sites, where the required consent has been obtained.
 
-### 1. Emails
+Google's certified consent-management platform presents the applicable privacy message and partner choices. Where that message applies, you can consent, choose **Do not consent**, or manage individual options. You can reopen it from **Privacy & cookie settings** at the bottom of a content page. Your choices can affect whether ads are personalized, non-personalized, limited, or unavailable. Loading Google's consent/ad library does not mean that you have agreed to personalized advertising.
 
-   We will not be collecting any email addresses of our users.
+The consent message lists the participating partners and their purposes. Learn more about [how Google uses information from partner sites](https://policies.google.com/technologies/partner-sites), [Google's advertising cookies](https://policies.google.com/technologies/ads), and [Google My Ad Center](https://myadcenter.google.com/). You can also use your browser's cookie and tracking controls. Blocking scripts may prevent the consent interface or ads from loading.
 
-### 2. Google Ads
+## Optional visitor analytics
 
-   - Third party vendors, including Google, use cookies to serve ads based on a user's prior visits to this website or other websites.
-   - Google's use of advertising cookies enables it and its partners to serve ads to you based on your visit to our site(s) and/or other sites on the Internet.
-   - You may opt out of personalized advertising by visiting [Ads Settings](https://www.google.com/settings/ads){:target="_blank"}.
-   - Alternatively, you can opt out of a third-party vendor's use of cookies for personalized advertising by visiting [www.aboutads.info](http://www.aboutads.info/choices/){:target="_blank"}.
+Google Analytics 4 is **off by default** on both sites. It loads only after you select **Enable analytics** in that site's footer and, where Google's consent message applies, the analytics consent choice permits it. Enabling analytics on one site does not enable it on the other.
 
-### 3. Google Analytics
-   This website uses Google Analytics. This happens only if you approve third party cookies and scripts. However, we have taken all actions we can to limit the power of Google. We have configured Google Analytics to anonymize IP addresses, use SSL at all time and we have agreed a Data Processing Amendment with Google. These measures were taken from a derective of the CBP (Dutch Institute for Privacy Protection) from March 2013 on how to legally use Google Analytics while not showing a cookie warning.
+When enabled, Analytics measures page visits and basic usage information, such as page URLs, browser/device characteristics and referral information. We disable Google signals and advertising-personalization signals in the site's Analytics configuration. We do not send email addresses or account information to Analytics from these sites.
 
+Choose **Disable analytics** to stop further collection by the site's tag and remove the host-scoped Analytics cookies that this integration manages. This does not erase data already processed by Google. Your on/off preference is stored in your browser for up to 180 days; if storage is unavailable, the choice lasts only for the current page. Clearing browser storage resets it. See [Google's privacy policy](https://policies.google.com/privacy) for Google's handling of collected information.
+
+## Cookies, storage and policy access
+
+Google's consent service stores privacy decisions so it can remember them. Optional Analytics uses host-scoped cookies with a configured lifetime of up to 180 days. Google and other advertising partners describe their storage and retention in the consent interface and their own policies. Hosting and other third-party services manage their own retention; this site does not set a single retention period for those providers.
+
+This privacy page loads no AdSense, Google Analytics or Google consent-message scripts. You can read it without choosing advertising or analytics preferences. Changes to this policy will be published here with an updated date.

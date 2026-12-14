@@ -2,4 +2,9 @@ theme: jekyll-theme-slate
 title: rpi-cm4-LiM-board
 description: A series of minimalistic Raspberry Pi (RPi) Compute Module 4 (CM4) Carrier Boards
 show_downloads: true
-google_analytics: G-8ZTPGFZSPV
+google_analytics_id: G-8ZTPGFZSPV
+
+privacy_policy_path: /pages/privacy.html
+
+exclude:
+  - ADSENSE.md
