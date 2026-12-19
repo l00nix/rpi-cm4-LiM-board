@@ -1,5 +1,6 @@
 {% unless page.privacy_page or page.no_ads %}
 <meta name="google-adsense-account" content="ca-pub-9992192301854026">
 <script src="{{ '/assets/js/privacy.js' | relative_url }}" data-measurement-id="{{ site.google_analytics_id }}"></script>
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9992192301854026" crossorigin="anonymous"></script>
+{% comment %}Keep LiM anchors off the top edge. This Google override also enables anchors if disabled in the account, so remove it if turning anchors off.{% endcomment %}
+<script async data-overlays="bottom" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9992192301854026" crossorigin="anonymous"></script>
 {% endunless %}
